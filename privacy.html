@@ -13,7 +13,7 @@
 <header>
   <h1>Privacy Policy</h1>
   <p class="lede">Simple Aisle</p>
-  <p class="muted">Effective 27 September 2026 (revised the same day: private stores, who-added names, notifications)</p>
+  <p class="muted">Effective 16 November 2026 (adds the optional Home Assistant connection). Previous version: 27 September 2026.</p>
   <nav><a href="index.html">Home</a><a href="support.html">Support</a></nav>
 </header>
 
@@ -21,7 +21,8 @@
   <p><strong>The short version.</strong> Simple Aisle has no account system and no server
   of its own. Your lists and purchase history are stored on your devices and, if iCloud is
   on, in your own iCloud account. If you share your household, the people you invite can see
-  it too. Arosemena Apps never receives your data. Nothing is sold or used for advertising.</p>
+  it too. If you connect Home Assistant, the stores you choose also go to <em>your</em> Home
+  Assistant. Arosemena Apps never receives your data. Nothing is sold or used for advertising.</p>
 </div>
 
 <h2>What is stored</h2>
@@ -32,10 +33,13 @@
     <tr><td>Purchase history: which item, which store, and the date and time you checked it off</td><td>Last purchased dates, suggestions, and statistics</td></tr>
     <tr><td>Your household's name</td><td>Shown in Settings and on sharing invitations</td></tr>
     <tr><td>Small preferences, such as which stores are expanded</td><td>So the app opens the way you left it (kept on each device only)</td></tr>
+    <tr><td>If you connect Home Assistant: its name and address, this device's key, and which items this device has sent</td><td>To sync with your Home Assistant (kept on each device only; the key is in the device's Keychain, never in iCloud)</td></tr>
   </tbody>
 </table>
 <p>Simple Aisle does not ask for your location, contacts, photos, or any other personal
-information, and it does not use prices or payment information of any kind.</p>
+information, and it does not use prices or payment information of any kind. The camera is
+used only if you choose to scan a Home Assistant pairing code; it reads the code and nothing
+is recorded or saved.</p>
 
 <h2>Where it is stored</h2>
 <ul>
@@ -60,8 +64,30 @@ that choice syncs between your own devices through iCloud.</p>
 <p>If you allow it, Simple Aisle notifies you when someone in your shared household adds an
 item. These notifications are created on your device from the changes iCloud delivers; no
 Simple Aisle server is involved. You can turn them off in Settings.</p>
-<p>So your data <strong>does</strong> leave your device when you use iCloud sync or sharing.
-It goes to Apple's iCloud and to the people you choose, and never to Arosemena Apps.</p>
+<h2>Home Assistant (optional)</h2>
+<p>Simple Aisle can sync with a <a href="https://www.home-assistant.io">Home Assistant</a> server
+that you run yourself, using the free
+<a href="https://github.com/ArosemenaApps/simple-aisle-home-assistant">Simple Aisle integration</a>.
+It's off until you connect it.</p>
+<ul>
+  <li><strong>What goes to Home Assistant.</strong> Only the stores you turn on: each item's name,
+      quantity and note, and whether it's been bought. Your household's name is shown there too.
+      Purchase history, statistics, private stores and stores you don't turn on are never sent.</li>
+  <li><strong>Where it goes.</strong> Straight from your iPhone or iPad to your own Home Assistant,
+      at the address you paired with: on your home network, or over HTTPS when you're away. No
+      Arosemena Apps server is involved, and Arosemena Apps never sees it.</li>
+  <li><strong>Who can see it there.</strong> Anyone with access to your Home Assistant and its
+      to-do lists, under the settings you control there. Changes made in Home Assistant come back
+      into Simple Aisle and are shared with your household as usual.</li>
+  <li><strong>Stopping.</strong> Disconnect in Settings → Integrations → Home Assistant, or revoke
+      the device in Home Assistant. You can also remove Simple Aisle's items from Home Assistant's
+      lists when you stop syncing a store. Making a store private removes its items from
+      Home Assistant.</li>
+</ul>
+
+<p>So your data <strong>does</strong> leave your device when you use iCloud sync, sharing or
+Home Assistant. It goes to Apple's iCloud, to the people you choose and to your own
+Home Assistant, and never to Arosemena Apps.</p>
 
 <h2>Siri and Shortcuts</h2>
 <p>If you use Simple Aisle with Siri or Shortcuts, the item and store names you speak or
